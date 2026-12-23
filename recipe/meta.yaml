@@ -3,7 +3,7 @@
 
 package:
   name: r-smooth
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bc209e38dc66f05d26b6cf4df9c1d80eba075e92bee008b05fec6f05c65c667e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
